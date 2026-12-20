@@ -1,5 +1,6 @@
 # Lumina — Infinite Canvas Workspace
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=flat&logo=vercel)](https://collaborative-infinite-canvas-appli.vercel.app/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=flat&logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-Strict-3178C6?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-Static%20Build-646CFF?style=flat&logo=vite&logoColor=white)](https://vitejs.dev/)
@@ -23,7 +24,7 @@ A local-first visual workspace for brainstorming, planning, and mapping ideas di
 - [Keyboard Shortcuts](#keyboard-shortcuts)
 - [Project Structure](#project-structure)
 - [Getting Started](#getting-started)
-- [Author](#author)
+- [Developer](#-developer)
 
 ---
 
@@ -36,7 +37,7 @@ Click **Use demo account** on the sign-in screen for instant access. Because ema
 
 ---
 
-## live demo
+## Live Demo
 
 [Open the live demo](https://collaborative-infinite-canvas-appli.vercel.app/)
 
@@ -44,16 +45,16 @@ Click **Use demo account** on the sign-in screen for instant access. Because ema
 
 ## Screenshots & Preview
 
-|                  Dashboard (Dark Mode)                   |                   Dashboard (Light Mode)                   |
-| :------------------------------------------------------: | :--------------------------------------------------------: |
+| Dashboard (Dark Mode) | Dashboard (Light Mode) |
+| :---: | :---: |
 | ![Dashboard Dark](public/screenshots/dashboard-dark.jpg) | ![Dashboard Light](public/screenshots/dashboard-light.jpg) |
 
-|                       Management Panel                       |                 Auth / Canvas View                 |
-| :----------------------------------------------------------: | :------------------------------------------------: |
+| Management Panel | Auth / Canvas View |
+| :---: | :---: |
 | ![Management Panel](public/screenshots/management-panel.jpg) | ![Auth Canvas](public/screenshots/auth-canvas.jpg) |
 
-|                                    Dashboard (Mobile)                                    |                                 Auth (Mobile)                                  |
-| :--------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------: |
+| Dashboard (Mobile) | Auth (Mobile) |
+| :---: | :---: |
 | <img src="public/screenshots/dashboard-mobile.jpg" alt="Dashboard Mobile" width="240" /> | <img src="public/screenshots/auth-mobile.jpg" alt="Auth Mobile" width="240" /> |
 
 ---
@@ -72,14 +73,14 @@ Click **Use demo account** on the sign-in screen for instant access. Because ema
 
 ## Tech Stack
 
-| Category                   | Technology                          | Notes                                                |
-| :------------------------- | :---------------------------------- | :--------------------------------------------------- |
-| **UI & Build**             | React 19, TypeScript (strict), Vite | Hash-based routing for static hosting (e.g., Vercel) |
-| **Styling**                | Tailwind CSS 4                      | Configured via the Vite plugin                       |
-| **State Management**       | Zustand                             | Domain stores with browser persistence               |
-| **Forms & Validation**     | React Hook Form + Zod               | Client-side schema validation                        |
-| **Motion, Icons & Toasts** | Framer Motion, Lucide React, Sonner | Transitions, iconography, notifications              |
-| **Canvas Renderer**        | Custom SVG / DOM                    | Zero React Flow dependency                           |
+| Category | Technology | Notes |
+| :--- | :--- | :--- |
+| **UI & Build** | React 19, TypeScript (strict), Vite | Hash-based routing for static hosting (e.g., Vercel) |
+| **Styling** | Tailwind CSS 4 | Configured via the Vite plugin |
+| **State Management** | Zustand | Domain stores with browser persistence |
+| **Forms & Validation** | React Hook Form + Zod | Client-side schema validation |
+| **Motion, Icons & Toasts** | Framer Motion, Lucide React, Sonner | Transitions, iconography, notifications |
+| **Canvas Renderer** | Custom SVG / DOM | Zero React Flow dependency |
 
 ---
 
@@ -94,27 +95,27 @@ Click **Use demo account** on the sign-in screen for instant access. Because ema
 
 ## Keyboard Shortcuts
 
-| Shortcut                     | Action                                     |
-| :--------------------------- | :----------------------------------------- |
-| `V` / `H`                    | Select / hand tool                         |
-| `S` / `T`                    | Sticky note / text                         |
-| `R` / `O` / `D` / `Y`        | Rectangle / circle / diamond / triangle    |
-| `A` / `L` / `F` / `C` / `M`  | Arrow / line / frame / connector / comment |
-| `Ctrl/Cmd + Z` / `Shift + Z` | Undo / redo                                |
-| `Ctrl/Cmd + C/X/V`           | Copy / cut / paste                         |
-| `Ctrl/Cmd + D`               | Duplicate selection                        |
-| `Ctrl/Cmd + K`               | Open search                                |
-| `Ctrl/Cmd + S`               | Save now                                   |
-| `Delete` / `Backspace`       | Delete selection                           |
-| `Space + drag`               | Pan the canvas                             |
-| `Shift + 1`                  | Fit content to screen                      |
-| `?`                          | Show all shortcuts                         |
+| Shortcut | Action |
+| :--- | :--- |
+| `V` / `H` | Select / hand tool |
+| `S` / `T` | Sticky note / text |
+| `R` / `O` / `D` / `Y` | Rectangle / circle / diamond / triangle |
+| `A` / `L` / `F` / `C` / `M` | Arrow / line / frame / connector / comment |
+| `Ctrl/Cmd + Z` / `Shift + Z` | Undo / redo |
+| `Ctrl/Cmd + C/X/V` | Copy / cut / paste |
+| `Ctrl/Cmd + D` | Duplicate selection |
+| `Ctrl/Cmd + K` | Open search |
+| `Ctrl/Cmd + S` | Save now |
+| `Delete` / `Backspace` | Delete selection |
+| `Space + drag` | Pan the canvas |
+| `Shift + 1` | Fit content to screen |
+| `?` | Show all shortcuts |
 
 ---
 
 ## Project Structure
 
-text
+```text
 src/
 ├── components/     Shared UI components
 ├── features/       Auth, canvas, collaboration, dashboard, layout, templates
@@ -124,21 +125,33 @@ src/
 ├── stores/         Zustand domain stores
 ├── types/          Shared TypeScript types
 └── utils/          Formatting and geometry helpers
+```
 
-Getting Started
-Prerequisites
-Node.js 20.19+ and npm
+---
 
-Install & Run
-Bash
+## Getting Started
+
+### Prerequisites
+
+- **Node.js** `20.19+` and **npm**
+
+### Install & Run
+
+```bash
 npm ci
 npm run dev
-Verification & Production Build
-Bash
+```
+
+### Verification & Production Build
+
+```bash
 npm run typecheck
 npm test
 npm run build
 npm run preview
+```
+
+---
 
 ## 👨‍💻 Developer
 
@@ -147,4 +160,3 @@ npm run preview
 [![GitHub](https://img.shields.io/badge/GitHub-Account-181717?style=flat&logo=github)](https://github.com/mohammedkhames792)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/mohamed-khamis-b50485270/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Website-0F172A?style=flat&logo=google-chrome)](https://my-portfolio-three-lemon-10.vercel.app/)
-```
