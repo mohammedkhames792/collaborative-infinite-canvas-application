@@ -114,7 +114,7 @@ Click **Use demo account** on the sign-in screen for instant access. Because ema
 
 ## Project Structure
 
-```text
+text
 src/
 ├── components/     Shared UI components
 ├── features/       Auth, canvas, collaboration, dashboard, layout, templates
